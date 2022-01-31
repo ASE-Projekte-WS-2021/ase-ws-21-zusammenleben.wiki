@@ -16,6 +16,8 @@ Key Features:
 
 Website: https://www.charlesproxy.com/
 
+Es gibt eine 30 Tage Testversion, die aber alle Features beinhaltet. Danach kostet es $50. So wie es aber im Netz gelobt wird, lohnt es sich.
+
 
 ***
 
@@ -23,17 +25,14 @@ Installation
 
 ***
 
-Installation
 
-
-Laden Sie zunächst Charles herunter. Wenn Sie Firefox verwenden, laden Sie auch das Firefox-Add-on herunter.
-
-Windows
-Führen Sie die Setup-Anwendung aus, um Charles in Ihrem Programme-Menü zu installieren.
-
-Mac OS X
-Entpacken Sie die heruntergeladene Datei durch einen Doppelklick und kopieren Sie die Charles-Anwendung in Ihren Programme-Ordner.
+Simpler Install
 
 
 ***
 
+Erste Schritte
+
+***
+
+Charles startet sobald ihr es aufruft euren http Traffic zu lesen und aufzulisten. Ihr habt zwei verschiedene Ansichten: Structure, in der alle Anfragen angezeigt werden und Sequence, in der ihr nach bestimmten Anfragen suchen könnt und die Reihenfolge der Anfragen wird aufgelistet. 
