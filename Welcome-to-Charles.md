@@ -6,7 +6,7 @@ Hinweis: Es gibt eine 30 Tage Testversion, die aber alle Features beinhaltet. Da
 
 Website: https://www.charlesproxy.com/
 
-### Key Features:
+### Key Features
 
 * SSL-Proxying
 
