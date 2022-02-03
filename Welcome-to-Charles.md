@@ -1,4 +1,4 @@
-# Was ist Charles?
+## Was ist Charles?
 
 Charles ist eine HTTP-Debbugging-Proxy-Serveranwendung, die plattformübergreifend verwendet werden kann. Charles ermöglicht für uns als Entwickler den kompletten HTTP- sowie SSL/HTTPS-Verkehr zwischen seinem lokalem Computer und dem Internet anzuzeigen. Hierzu gehören Anfragen, Antworten und die HTTP-Header (die die Cookies und Caching-Informationen enthalten).
 
@@ -20,7 +20,7 @@ Website: https://www.charlesproxy.com/
 
 * Haltepunkte zum Abfangen und Bearbeiten von Anfragen oder Antworten
 
-### Installation und Web Konfiguration
+### Installation und Webkonfiguration
 
 1. [Download Charles](https://www.charlesproxy.com/latest-release/download.do)
 2. Betriebssystem auswählen
@@ -46,6 +46,10 @@ Auch hier einige Hinweise:
 8. Geben Sie die Portnummer von Charles als Proxy-Port ein (in der Regel 8888).
 
 Quelle: https://ideausher.com/blog/beginners-guide-to-charles-proxy/
+
+### Dokumentation
+
+Dieser [Link](https://www.charlesproxy.com/documentation/) führt euch direkt zur Dokumentation.
 
 ***
 
