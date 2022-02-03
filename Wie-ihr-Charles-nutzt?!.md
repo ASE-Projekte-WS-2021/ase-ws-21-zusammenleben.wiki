@@ -12,6 +12,7 @@ Quelle: https://www.charlesproxy.com/assets/sm/upload/e8/jh/mj/ox/charles-window
 > * Anfragen (Requests) werden im Sitzungsfenster angezeigt, wenn sie aufgezeichnet werden.
 > * Wenn Ihr auf eine Anfrage klickt, wird der "Request Viewer" im Sessionfenster geladen, um euch die jeweiligen Details anzuzeigen.
 > * Mit Rechtsklick auf Requets oder Responses könnt Ihr diese speichern oder kopieren
+* Daten können aus einer Sitzung in Charles exportiert werden (File -> Export Session)
 
 * Kleiner Tipp von uns: Es kann leicht passieren, dass die Session komplett überladen sind mit Anfragen und Antworten von verschiedenen Hosts. Aktiviert am Besten die "Focus-Funktion". Mit dieser Funktion könnt Ihr die Hosts, die euch wichtig sind, von denen trennen, die für euch irrelevant sind.
 > * Um "Focus" für einen Host zu aktivieren, klickt Ihr mit der rechten Maustaste auf den Hostnamen im Strukturbaum und wählt den Eintrag "Focus" aus dem Menü aus.
