@@ -16,20 +16,15 @@ Quelle: https://www.charlesproxy.com/assets/sm/upload/e8/jh/mj/ox/charles-window
 * Kleiner Tipp von uns: Es kann leicht passieren, dass die Session komplett überladen sind mit Anfragen und Antworten von verschiedenen Hosts. Aktiviert am Besten die "Focus-Funktion". Mit dieser Funktion könnt Ihr die Hosts, die euch wichtig sind, von denen trennen, die für euch irrelevant sind.
 > * Um "Focus" für einen Host zu aktivieren, klickt Ihr mit der rechten Maustaste auf den Hostnamen im Strukturbaum und wählt den Eintrag "Focus" aus dem Menü aus.
 
-
-
 ***
 
-## Aktivierung von Charles Proxy SSL
-
-***
-
+### Aktivierung von Charles Proxy SSL
 
 Charles SSL Proxying ermöglicht es, eine bestimmte Anfrage eures Servers zu lesen. Die Schritte dafür sind folgende:
 
-Identifiziert den Menüpunkt Proxy und wählt SSL-Proxy-Einstellungen.
-Klickt auf die Schaltfläche **Hinzufügen**, und fügen Sie in der Auswahl des Bereichs **Bearbeiten** _*_ im Feld **Host** und _443_ im Feld **Port** hinzu. Hier bedeutet *, dass der Charles Proxy jede URL entschlüsseln wird.
-So können Sie alle Daten lesen, die aus allen Anfragen und Antworten stammen.
+1. Identifiziert den Menüpunkt Proxy und wählt SSL-Proxy-Einstellungen.
+1. Klickt auf die Schaltfläche **Hinzufügen**, und fügen Sie in der Auswahl des Bereichs **Bearbeiten** _*_ im Feld **Host** und _443_ im Feld **Port** hinzu. Hier bedeutet *, dass der Charles Proxy jede URL entschlüsseln wird.
+1. So können Sie alle Daten lesen, die aus allen Anfragen und Antworten stammen.
 
 ***
 
