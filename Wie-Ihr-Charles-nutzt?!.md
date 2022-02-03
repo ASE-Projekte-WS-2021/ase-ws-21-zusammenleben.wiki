@@ -38,7 +38,7 @@ Wählt eure jeweiligen Knoten mit der rechten Maustaste aus und wählt "Repeat A
 In Charles sollte nun eine neue Sitzung geöffnet werden, in der nur die Responses aus Eurem Lasttest angezeigt werden. Klickt einfach auf die verschiedenen Knoten, um die Übersichts-, Zusammenfassungs- und Diagrammansichten zu verwenden, um euch die Ergebnisse anzuzeigen.
 
 ***
-### Feature Liste
+### Feature-Liste
 
 Im folgenden haben wir euch noch zusammenfassend eine kleine Featureliste zusammengestellt:
 
