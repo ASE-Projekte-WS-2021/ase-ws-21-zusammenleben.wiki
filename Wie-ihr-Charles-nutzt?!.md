@@ -33,7 +33,7 @@ Charles SSL Proxying ermöglicht es, eine bestimmte Anfrage eures Servers zu les
 
 Die Möglichkeit mit Charles Lasttests durchzuführen wollen wir euch nicht vorenthalten. Um solch ein Test zu laden, müsst ihr zunächst eine neue Session in Charles starten und diese aufzeichnen. Anschließend speichert ihr diese.
 
-Wählen Sie den Site-Knoten aus der Baumstruktur (oder einen beliebigen anderen Knoten); Klicken Sie mit der rechten Maustaste und wählen Sie Wiederholen Erweitert . Sie können dann einige der Merkmale Ihres Lasttests angeben, einschließlich der Anzahl der Wiederholungen jeder Anforderung und mit welcher Gleichzeitigkeitsstufe. Die Gleichzeitigkeitsebene gibt an, wie viele Benutzer die Website besuchen, und die Iterationen, wie oft. Wählen Sie aus, dass die Ergebnisse in einer neuen Sitzung angezeigt werden sollen.
+Wählt eure jeweiligen Knoten mit der rechten Maustaste aus und wählt "Repeat Advanced". Anschließend könnt ihr dann einige der Merkmale eures Lasttests angeben, einschließlich der Anzahl der Wiederholungen jeder Anforderung und mit welchem "Concurrency Level".
 
 In Charles sollte nun eine neue Sitzung geöffnet werden, in der nur die Responses aus Eurem Lasttest angezeigt werden. Klickt einfach auf die verschiedenen Knoten, um die Übersichts-, Zusammenfassungs- und Diagrammansichten zu verwenden, um euch die Ergebnisse anzuzeigen.
 
