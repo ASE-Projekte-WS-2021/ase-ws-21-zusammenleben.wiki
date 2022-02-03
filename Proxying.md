@@ -1,3 +1,6 @@
+Charles ist ein HTTP- und SOCKS-Proxy-Server. Das Proxying von Anfragen und Antworten ermöglicht es Charles, Anfragen zu überprüfen und zu ändern, während sie vom Client an den Server übermittelt werden, sowie die Antwort, wenn sie vom Server an den Client übermittelt wird. In diesem Abschnitt werden einige der von Charles bereitgestellten Proxyfunktionen beschrieben. Siehe auch den Abschnitt Werkzeuge.
+
+
 ## #3 SSL-Proxying
 
 Wenn ihr Charles Proxy SSL in den Einstellungen von Charles aktiviert, wie in den vorangegangenen Abschnitten beschrieben, wird diese Option aktiviert, und ihr könnt dementsprechend die SSL-Proxying-Funktion jederzeit beenden.
