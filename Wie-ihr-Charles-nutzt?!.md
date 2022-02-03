@@ -23,20 +23,10 @@ Quelle: https://www.charlesproxy.com/assets/sm/upload/e8/jh/mj/ox/charles-window
 Charles SSL Proxying ermöglicht es, eine bestimmte Anfrage eures Servers zu lesen. Die Schritte dafür sind folgende:
 
 1. Identifiziert den Menüpunkt Proxy und wählt SSL-Proxy-Einstellungen.
-1. Klickt auf die Schaltfläche **Hinzufügen**, und fügt in der Auswahl des Bereichs **Bearbeiten** _*_ im Feld **Host** und _443_ im Feld **Port** hinzu. Hier bedeutet *, dass der Charles Proxy jede URL entschlüsseln wird.
-1. So könnt ihr alle Daten lesen, die aus allen Anfragen und Antworten stammen.
+2. Klickt auf die Schaltfläche **Hinzufügen**, und fügt in der Auswahl des Bereichs **Bearbeiten** _*_ im Feld **Host** und _443_ im Feld **Port** hinzu. Hier bedeutet *, dass der Charles Proxy jede URL entschlüsseln wird.
+3. So könnt ihr alle Daten lesen, die aus allen Anfragen und Antworten stammen.
 
 ***
-
-## Traffic Ansicht
-
-***
-
-Charles startet sobald ihr es aufruft euren http Traffic zu lesen und aufzulisten. Ihr habt zwei verschiedene Ansichten: Structure, in der alle Anfragen angezeigt werden und Sequence, in der ihr nach bestimmten Anfragen suchen könnt und die Reihenfolge der Anfragen wird aufgelistet.
-
-
-***
-
 # Feature Liste
 
 ***
