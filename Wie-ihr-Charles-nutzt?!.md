@@ -28,7 +28,17 @@ Charles SSL Proxying ermöglicht es, eine bestimmte Anfrage eures Servers zu les
 3. So könnt ihr alle Daten lesen, die aus allen Anfragen und Antworten stammen.
 
 ***
-# Feature Liste
+
+### Lasttest (Load Testing)
+
+Charles besitzt Lasttestfähigkeiten. Um den Test zu laden, starten Sie zunächst eine neue Sitzung in Charles und zeichnen Sie eine Browsersitzung auf, in der Sie auf der Website navigieren. Sie können Formulare ausfüllen und alle anderen Aufgaben auf der Website ausführen, solange sie reproduzierbar sind. Nachdem Sie diese Aufzeichnung gemacht haben, schlage ich vor, die Sitzung zu speichern, damit Sie darauf zurückkommen können.
+
+Wählen Sie den Site-Knoten aus der Baumstruktur (oder einen beliebigen anderen Knoten); Klicken Sie mit der rechten Maustaste und wählen Sie Wiederholen Erweitert . Sie können dann einige der Merkmale Ihres Lasttests angeben, einschließlich der Anzahl der Wiederholungen jeder Anforderung und mit welcher Gleichzeitigkeitsstufe. Die Gleichzeitigkeitsebene gibt an, wie viele Benutzer die Website besuchen, und die Iterationen, wie oft. Wählen Sie aus, dass die Ergebnisse in einer neuen Sitzung angezeigt werden sollen.
+
+In Charles wird eine neue Sitzung geöffnet, in der nur die Anforderungen aus Ihrem Lasttest angezeigt werden. Sie können dann auf verschiedene Knoten klicken (einschließlich des Site-Knotens) und die Übersichts-, Zusammenfassungs- und Diagrammansichten verwenden, um Ihre Ergebnisse anzuzeigen.
+
+***
+### Feature Liste
 
 ***
 
