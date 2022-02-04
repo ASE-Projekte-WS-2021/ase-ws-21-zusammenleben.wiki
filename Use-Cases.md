@@ -32,3 +32,12 @@ Mit "_Map Remote_" ändert Ihr den Anforderungsstandort gemäß den konfiguriert
 ![](https://github.com/ASE-Projekte-WS-2021/ase-ws-21-zusammenleben/blob/development/imagesforwiki/MapLocal1.PNG)
 
 * Rechtsklick -> Wählt im Menü "_Breakpoints_"
+* Aktualisiert die API. Charles öffnet euch sofort das "_Breakpoint-Menü_"
+
+![](https://github.com/ASE-Projekte-WS-2021/ase-ws-21-zusammenleben/blob/development/imagesforwiki/Breakpoints.PNG)
+
+* Klickt Rechts unter auf "Execute"
+
+![](https://github.com/ASE-Projekte-WS-2021/ase-ws-21-zusammenleben/blob/development/imagesforwiki/Breakpoints2.PNG)
+
+* Nun wählt den Reiter "_Edit Request_". Hier könnt Ihr den Inhalt der API direkt bearbeiten und nochmals mit "Execute" ausführen. Der geändert Inhalt wird euch nun in der API angezeigt.
