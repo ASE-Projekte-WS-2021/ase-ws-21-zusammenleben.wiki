@@ -1,10 +1,10 @@
 ## Proxyfunktionen
 
-Das Proxying ermöglicht es Charles, Anfragen zu überprüfen und zu ändern, während sie vom Client an den Server übermittelt werden, sowie die Antwort, wenn sie vom Server an den Client übermittelt wird. Im Folgende stellen wir kurz die Proxyfunktionen vor, die Charles anbietet: 
+Das Proxying ermöglicht es Charles, Anfragen zu überprüfen und zu ändern, während sie vom Client an den Server übermittelt werden, sowie die Antwort, wenn sie vom Server an den Client übermittelt wird. Im Folgende stellen wir kurz die **Proxyfunktionen** vor, die Charles anbietet: 
 
 ### Bandwidth Throttle / Bandwidth Simulator
 
-Charles kann unteranderem dafür verwendet werden, um die Bandbreite und Latenz eurer Internetverbindung anzupassen. Die Bandbreite kann auf beliebige Bytes pro Sekunde gedrosselt werden, um zu ermöglichen, dass beliebig viele Verbindungsgeschwindigkeiten simuliert werden können. Ebenso kann die Latenz auch auf eine beliebige Anzahl von Millisekunden eingestellt werden. Die Latenzverzögerung simuliert die Latenz, die bei langsameren Verbindungen auftritt, d. h. die Verzögerung zwischen dem Stellen einer Anfrage und dem Empfang der Anfrage am anderen Ende
+Charles kann unteranderem dafür verwendet werden, um die Bandbreite und Latenz eurer Internetverbindung anzupassen. Die Bandbreite kann auf beliebige Bytes pro Sekunde gedrosselt werden, um zu ermöglichen, dass beliebig viele Verbindungsgeschwindigkeiten simuliert werden können. Ebenso kann die Latenz auch auf eine beliebige Anzahl von Millisekunden eingestellt werden.
 
 ### Breakpoints Tool
 
@@ -15,7 +15,7 @@ Das Breakpoint-Tool ermöglicht, dass Anforderungen und Antworten abfangen werde
 
 ### SSL-Proxying
 
-Hier fungiert Charles als "Man-in-the-Middle-HTTPS-Proxy"., um die Kommunikation zwischen Webbrowser und SSL-Webserver konkret anzeigen können. Anstatt dass euer Browser das Zertifikat des Servers sieht, generiert Charles dynamisch ein Zertifikat für den Server und signiert es mit seinem eigenen Stammzertifikat.
+Hier fungiert Charles als "_Man-in-the-Middle-HTTPS-Proxy_", um die Kommunikation zwischen Webbrowser und SSL-Webserver konkret anzeigen können. Anstatt dass euer Browser das Zertifikat des Servers sieht, generiert Charles dynamisch ein Zertifikat für den Server und signiert es mit seinem eigenen Stammzertifikat.
 
 SSL-Proxy ein- oder ausschalten könnt Ihr in den Proxy-Einstellungen.
 
@@ -29,4 +29,4 @@ HTTP oder HTTPS/SSL: Charles kann einen Reverse-Proxy zu einem HTTP- oder HTTPS-
 
 ### Port Forwarding
 
-Das "Port Forwarding Tool" ermöglich das Konfigurieren jedes TCP/IP- oder UDP-Port, so dass dieses von Charles an einen entfernten Host weitergeitet werden kann. 
+Das "_Port Forwarding Tool_" ermöglich das Konfigurieren jedes TCP/IP- oder UDP-Port, so dass dieses von Charles an einen entfernten Host weitergeitet werden kann. 
