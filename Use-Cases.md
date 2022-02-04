@@ -12,7 +12,8 @@ Mit "_Map Local_" könnt Ihr beliebige lokale Dateien so verwenden, als wären d
 
 ![](https://github.com/ASE-Projekte-WS-2021/ase-ws-21-zusammenleben/blob/development/imagesforwiki/MapLocal2.PNG)
 
-* Wählt über "Choose" euere lokale Datei aus. Wenn die API neu geladen wir, öffnen sich die Inhalte eurer ausgewählten Datei. 
+* Wählt über "Choose" euere lokale Datei aus. Wenn die API neu geladen wir, öffnen sich die Inhalte eurer ausgewählten Datei.
+* Aktualisiert die API. Charles öffnet euch sofort das "_Breakpoint-Menü_"
 
 ### 2. Map Remote
 
