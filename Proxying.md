@@ -10,7 +10,7 @@ Charles kann unteranderem dafür verwendet werden, um die Bandbreite und Latenz 
 
 Das Breakpoint-Tool ermöglicht, dass Anforderungen und Antworten abfangen werden, bevor sie durch Charles geleitet werden. Vorteil besteht darin, ihr könnt Anfrage oder Antwort prüfen und bearbeiten und anschließend entscheiden, ob Ihr fortfahrt oder sie blockiert.
 
-**Funktionsweise:** Wenn eine Anfrage oder Antwort einen Breakpoint auslöst, öffnet sich automatisch das Breakpoints-Fenster in Charles und kommt in den Vordergrund. Das Fenster "Breakpoints" enthält eine Liste aller Anforderungen und Antworten, die derzeit abgefangen werden. Wählt konkret eine Anfrage oder Antwort aus, um den Inhalt anzuzeigen und zu bearbeiten. Anschließend könnt Ihr entscheiden, ob Ihr den "Breakpoint" ausführt oder abbrecht.
+**Funktionsweise:** Wenn eine Anfrage oder Antwort einen Breakpoint auslöst, öffnet sich automatisch das Breakpoints-Fenster in Charles und erscheint im Vordergrund. Das Fenster "Breakpoints" enthält eine Liste aller Anforderungen und Antworten, die derzeit abgefangen werden. Wählt konkret eine Anfrage oder Antwort aus, um den Inhalt anzuzeigen und zu bearbeiten. Anschließend könnt Ihr entscheiden, ob Ihr den "Breakpoint" ausführt oder abbrecht.
 
 
 ### SSL-Proxying
