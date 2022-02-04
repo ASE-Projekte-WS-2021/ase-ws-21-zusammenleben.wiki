@@ -27,3 +27,7 @@ Mit "_Map Remote_" ändert Ihr den Anforderungsstandort gemäß den konfiguriert
 * Füllt im Bereich "_Map to_" die notwendigen Informationen aus. Fügt bei "_Host_" die entsprechende URL der Website ein. Wenn die API neu geladen wir, öffnen sich die entsprechenden Website.
 
 ### 3. Breakpoints
+
+![](https://github.com/ASE-Projekte-WS-2021/ase-ws-21-zusammenleben/blob/development/imagesforwiki/MapLocal1.PNG)
+
+* Rechtsklick -> Wählt im Menü "_Breakpoints_"
