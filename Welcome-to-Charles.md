@@ -2,7 +2,7 @@
 
 Charles ist eine HTTP-Debbugging-Proxy-Serveranwendung, die plattformübergreifend verwendet werden kann. Charles ermöglicht für uns als Entwickler den kompletten HTTP- sowie SSL/HTTPS-Verkehr zwischen seinem lokalem Computer und dem World Wide Web anzuzeigen. Hierzu gehören Anfragen (Requests), Antworten (Responses) und die HTTP-Header (die die Cookies und Caching-Informationen enthalten).
 
-Hinweis: Es gibt eine 30 Tage Testversion, die aber alle Features beinhaltet. Danach kostet es $50. So wie es aber im Netz gelobt wird, lohnt es sich. Verwendet Ihr die Testversion, so müsst Ihr Charles alle 30 Minuten neu starten!
+**Hinweis:** Es gibt eine 30 Tage Testversion, die aber alle Features beinhaltet. Danach kostet es $50. So wie es aber im Netz gelobt wird, lohnt es sich. Verwendet Ihr die Testversion, so müsst Ihr Charles alle 30 Minuten neu starten!
 
 Website: https://www.charlesproxy.com/
 
