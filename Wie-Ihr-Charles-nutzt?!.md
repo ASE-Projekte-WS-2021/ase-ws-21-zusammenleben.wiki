@@ -6,15 +6,15 @@ Wenn ihr Charles öffnet sollte euch dieses Interface erscheinen:
 
 Quelle: https://www.charlesproxy.com/assets/sm/upload/e8/jh/mj/ox/charles-windows.png?k=2859e547c4
 
-* Das Sessionfenster auf der linken Seite zeigt euch eure aufgezeichneten Informationen. Das Sessionfenster kann in der Strukturansicht und Sequenzansicht angezeigt werden. Im Menü über File könnt ihr neu Session hinzufügen, löschen, speichern, etc. 
-* "Recording" ist die primäre Funktion von Charles. Anfragen und Antworten (Requests & Responses) werden in der aktuellen Session aufgezeichnet.
+* Das Sessionfenster auf der linken Seite zeigt euch eure aufgezeichneten Informationen. Das Sessionfenster kann in der Strukturansicht und Sequenzansicht angezeigt werden. Im Menü über File könnt Ihr neu Session hinzufügen, löschen, speichern, etc. 
+* "_Recording_" ist die primäre Funktion von Charles. Anfragen und Antworten (Requests & Responses) werden in der aktuellen Session aufgezeichnet.
 * Requests & Responses bilden die grundlegenden Elemente die in Charles aufgezeichnet werden. Anfrage vom Computer an den Server und der Antwort vom Server
 > * Anfragen (Requests) werden im Sitzungsfenster angezeigt, wenn sie aufgezeichnet werden.
 > * Wenn Ihr auf eine Anfrage klickt, wird der "Request Viewer" im Sessionfenster geladen, um euch die jeweiligen Details anzuzeigen.
 > * Mit Rechtsklick auf Requets oder Responses könnt Ihr diese speichern oder kopieren
 * Daten können aus einer Session in Charles importiert/exportiert werden (File -> Import/Export Session)
 
-* Kleiner Tipp von uns: Es kann leicht passieren, dass die Session komplett überladen sind mit Anfragen und Antworten von verschiedenen Hosts. Aktiviert am Besten die "Focus-Funktion". Mit dieser Funktion könnt Ihr die Hosts, die euch wichtig sind, von denen trennen, die für euch irrelevant sind.
+* Kleiner Tipp von uns: Es kann leicht passieren, dass die Session komplett überladen sind mit Anfragen und Antworten von verschiedenen Hosts. Aktiviert am Besten die "_Focus-Funktion_". Mit dieser Funktion könnt Ihr die Hosts, die euch wichtig sind, von denen trennen, die für euch irrelevant sind.
 > * Um "Focus" für einen Host zu aktivieren, klickt Ihr mit der rechten Maustaste auf den Hostnamen im Strukturbaum und wählt den Eintrag "Focus" aus dem Menü aus.
 
 ***
